@@ -10,3 +10,9 @@ export async function getMostActiveSymbols(params: {
   const limit = Math.min(Math.max(params.limit, 1), MAX_LIMIT);
   return Promise.resolve(mostActiveMock.slice(0, limit));
 }
+
+// GET /api/symbols
+export async function getSymbols(): Promise<string[]> {
+  const universe = mostActiveMock.map((s) => s.symbol).sort();
+  return Promise.resolve(universe);
+}
