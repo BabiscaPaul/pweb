@@ -1,0 +1,36 @@
+Tema 2
+1. 2. Începeți implementarea pentru aplicația proiectată la Tema 1 adăugând noile funcționalități
+prezentate mai jos.
+Cerințe:
+(5p) Implementați toate mockupurile proiectate:
+• Implementați pagina principala si meniul de navigare pentru aplicația Web. Meniul de
+navigare trebuie să permită accesul la toate paginile aplicației și să reflecte structura
+definită anterior 1p
+• Implementați paginile corespunzătoare structurii definite în proiectarea inițială, astfel
+încât: fiecare secțiune din meniu să aibă conținut specific pentru funcționalitățile
+identificate 2p
+• Stilizare pagini 2p
+(2p) Implementarea a minim două componente interactive de tip filtrare sau selecție, dintre
+următoarele:
+• DatePicker (selectare interval dată început și dată final)
+• Filtru pe categorii / domenii / tipuri
+• Dropdown dinamic
+• Slider pentru interval (range slider)
+• Select multiplu
+(2p) Implementarea unei componente de vizualizare sau prezentare interactivă a datelor,
+dintre următoarele:
+• Grafic dinamic (bar chart, line chart, pie chart, etc.)
+• Tabel interactiv (sortare, filtrare, paginare)
+• Dashboard cu metrici relevante
+• Vizualizare comparativă a rezultatelor (ex: două grafice corelate)
+Observații:
+• Folosiți limbajele HTML 5, CSS si JS. Se accepta utilizarea de framework-uri web existente
+pentru frontend care pun la dispoziție librarii avansate pentru aceste limbaje conform
+arhitecturii tehnice de la Tema 1.
+• Folosiți validatoare pentru a preveni transmiterea de date eronate.
+• Folosiți aspecte de utilizabilitate si accesibilitate.
+• Integrați principii pentru design responsiv (mobile-friendly)
+• Folosiți date mock/statice pentru paginile implementate (fără backend încă)
+• Tema trebuie încărcata pe Git înainte de prezentare
+• La evaluare se vor considera următoarele aspecte legate de aplicație: meniuri, utilizare
+butoane pentru navigare, design pagina, tabele, paginare, font-uri adecvate, imagini, etc.
